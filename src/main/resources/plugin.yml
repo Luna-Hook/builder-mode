@@ -1,0 +1,15 @@
+name: BuilderMode
+version: 1.1.0
+main: com.buildermode.BuilderModePlugin
+api-version: '1.21'
+authors: [Luna Hook]
+description: Builder mode plugin for builders
+
+commands:
+  buildermode:
+    description: Main builder mode command
+    usage: /<command> <subcommand> [args]
+    aliases: [bm]
+  bmt:
+    description: Toggle builder mode
+    usage: /<command>
